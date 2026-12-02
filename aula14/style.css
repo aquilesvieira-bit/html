@@ -58,7 +58,7 @@ i {
 
 /* Contorno para quem navega pelo teclado */
 a:focus-visible {
-  outline: 3px solid #f68e36;
+  outline: 3px solid lch(12.68% 45.71 301.62);
   outline-offset: 3px;
 }
 
@@ -106,7 +106,7 @@ header {
 
 .cabecalho-icones a:hover i {
   animation: sobe-e-desce 0.8s infinite alternate;
-  color: #d34040;
+  color:lch(12.68% 45.71 301.62);
 }
 @keyframes sobe-e-desce {
   from { transform: translateY(0) scale(1); }
@@ -130,8 +130,8 @@ header {
 }
 
 .cabecalho-botao:hover {
-  border: 1px solid #d34040;
-  background-color: #d34040;
+  border: 1px solid lch(12.68% 45.71 301.62);
+  background-color: lch(12.68% 45.71 301.62);
 }
 
 /* ===== HERO (frase principal) ===== */
@@ -160,7 +160,7 @@ header {
 .botao-contato {
   padding: 14px 28px;
   color: #fff;
-  background-color: #d94140;
+  background-color: lch(12.68% 45.71 301.62);
   font-size: 18px;
   font-weight: 600;
   margin: 14px 0;
@@ -265,7 +265,7 @@ header {
 
 .corte-preco {
   color: #fff;
-  background-color: #d94140;
+  background-color: lch(12.68% 45.71 301.62);
   padding: 4px 8px;
   border-radius: 4px;
 }
